@@ -658,7 +658,7 @@ class WI_Board_Management {
       //$_POST is slashed, so we use wp_filter_post_kses(), which unslashes the
       //content, filters it and slashes it again.  We store the content slashed
       //and strip the slashes when we display it.  Passing slashed content
-      //straight to wp_kses_post() broke links starting in WordPress 7.1, adding
+      //straight to wp_kses_post() broke links starting in WordPress 7.2, adding
       //&quot; to their URLs each time the resources were saved.
       $clean_content = wp_filter_post_kses( $_POST['board_resources'] );
 
