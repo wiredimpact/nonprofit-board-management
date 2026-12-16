@@ -2,7 +2,7 @@
 Contributors: wiredimpact
 Tags: nonprofits, boards, non-profits, directors, board governance
 Requires at least: 3.0
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 1.3.3
 License: GPLv3
 License URI: http://www.gnu.org/licenses/lgpl-3.0.html
@@ -97,7 +97,8 @@ If you have more questions you can always head over to https://wordpress.org/sup
 == Changelog ==
 
 = 1.3.3 =
-* Fixed an issue in WordPress 7.1 where links in your board resources broke each time they were saved.
+* Fixed an issue in WordPress 7.2 where links in your board resources broke each time they were saved.
+* Tested up to WordPress 7.2.
 
 = 1.3.2 =
 * Fixed a security vulnerability where users without the right permissions could view board content, RSVP to events and add themselves as board members.
