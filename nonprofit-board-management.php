@@ -4,7 +4,7 @@ Plugin Name: Nonprofit Board Management
 Text Domain: nonprofit-board-management
 Domain Path: /languages
 Description: A simple, free way to manage your nonprofit’s board.
-Version: 1.3.2
+Version: 1.3.3
 Author: Wired Impact
 Author URI: https://wiredimpact.com/?utm_source=wordpress_admin&utm_medium=plugins_page&utm_campaign=nonprofit_board_management
 License: GPLv3
@@ -655,7 +655,12 @@ class WI_Board_Management {
       }
 
       //Sanitize the board resources content, then save or delete it.
-      $clean_content = wp_kses_post( $_POST['board_resources'] );
+      //$_POST is slashed, so we use wp_filter_post_kses(), which unslashes the
+      //content, filters it and slashes it again.  We store the content slashed
+      //and strip the slashes when we display it.  Passing slashed content
+      //straight to wp_kses_post() broke links starting in WordPress 7.1, adding
+      //&quot; to their URLs each time the resources were saved.
+      $clean_content = wp_filter_post_kses( $_POST['board_resources'] );
 
       do_action( 'winbm_save_board_resources', $clean_content );
 
