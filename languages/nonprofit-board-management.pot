@@ -9,14 +9,14 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-17T07:21:20-06:00\n"
+"POT-Creation-Date: 2026-12-17T09:09:55-06:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: nonprofit-board-management\n"
 
 #. Plugin Name of the plugin
 #: nonprofit-board-management.php
-#: nonprofit-board-management.php:402
+#: nonprofit-board-management.php:397
 msgid "Nonprofit Board Management"
 msgstr ""
 
@@ -38,7 +38,7 @@ msgstr ""
 #: includes/class-board-committees.php:64
 #: includes/class-board-committees.php:76
 #: includes/class-board-committees.php:512
-#: nonprofit-board-management.php:417
+#: nonprofit-board-management.php:412
 msgid "Board Committees"
 msgstr ""
 
@@ -51,7 +51,7 @@ msgid "&#43; Add Board Committee"
 msgstr ""
 
 #: includes/class-board-committees.php:67
-#: nonprofit-board-management.php:424
+#: nonprofit-board-management.php:419
 msgid "Add Board Committee"
 msgstr ""
 
@@ -196,7 +196,7 @@ msgstr ""
 
 #: includes/class-board-events.php:167
 #: includes/class-board-events.php:179
-#: nonprofit-board-management.php:411
+#: nonprofit-board-management.php:406
 msgid "Board Events"
 msgstr ""
 
@@ -209,7 +209,7 @@ msgid "&#43; Add Board Event"
 msgstr ""
 
 #: includes/class-board-events.php:170
-#: nonprofit-board-management.php:423
+#: nonprofit-board-management.php:418
 msgid "Add Board Event"
 msgstr ""
 
@@ -406,224 +406,224 @@ msgid_plural " and <a href=\"#\" class=\"get-names\" data-id=\"%d\">%s others</a
 msgstr[0] ""
 msgstr[1] ""
 
-#: nonprofit-board-management.php:366
+#: nonprofit-board-management.php:367
 msgid "Woops. We weren't able to allow you to RSVP.  Please try again."
 msgstr ""
 
-#: nonprofit-board-management.php:368
+#: nonprofit-board-management.php:369
 msgid "Woops. We weren't able to show you the description.  Please contact support."
 msgstr ""
 
-#: nonprofit-board-management.php:371
+#: nonprofit-board-management.php:372
 msgid "Woops. We weren't able to show you the attendees.  Please contact support."
 msgstr ""
 
-#: nonprofit-board-management.php:374
+#: nonprofit-board-management.php:375
 msgid " You only need to fill this out if all board members will be listed on the public website."
 msgstr ""
 
-#: nonprofit-board-management.php:402
+#: nonprofit-board-management.php:397
 msgid "Board Mgmt"
 msgstr ""
 
-#: nonprofit-board-management.php:405
-#: nonprofit-board-management.php:763
+#: nonprofit-board-management.php:400
+#: nonprofit-board-management.php:758
 msgid "Board Members"
 msgstr ""
 
-#: nonprofit-board-management.php:430
-#: nonprofit-board-management.php:571
+#: nonprofit-board-management.php:425
+#: nonprofit-board-management.php:566
 msgid "Board Resources"
 msgstr ""
 
-#: nonprofit-board-management.php:432
-#: nonprofit-board-management.php:627
+#: nonprofit-board-management.php:427
+#: nonprofit-board-management.php:622
 msgid "Edit Your Board Resources"
 msgstr ""
 
-#: nonprofit-board-management.php:433
-#: nonprofit-board-management.php:697
+#: nonprofit-board-management.php:428
+#: nonprofit-board-management.php:692
 msgid "Support"
 msgstr ""
 
-#: nonprofit-board-management.php:443
+#: nonprofit-board-management.php:438
 msgid "Board Members "
 msgstr ""
 
-#: nonprofit-board-management.php:445
+#: nonprofit-board-management.php:440
 msgid "&#43; Add New User"
 msgstr ""
 
-#: nonprofit-board-management.php:455
-#: nonprofit-board-management.php:464
-#: nonprofit-board-management.php:786
+#: nonprofit-board-management.php:450
+#: nonprofit-board-management.php:459
+#: nonprofit-board-management.php:781
 msgid "Name"
 msgstr ""
 
-#: nonprofit-board-management.php:456
-#: nonprofit-board-management.php:465
-#: nonprofit-board-management.php:787
+#: nonprofit-board-management.php:451
+#: nonprofit-board-management.php:460
+#: nonprofit-board-management.php:782
 msgid "Phone"
 msgstr ""
 
-#: nonprofit-board-management.php:457
-#: nonprofit-board-management.php:466
-#: nonprofit-board-management.php:788
+#: nonprofit-board-management.php:452
+#: nonprofit-board-management.php:461
+#: nonprofit-board-management.php:783
 msgid "Email"
 msgstr ""
 
-#: nonprofit-board-management.php:458
-#: nonprofit-board-management.php:467
+#: nonprofit-board-management.php:453
+#: nonprofit-board-management.php:462
 msgid "Job"
 msgstr ""
 
-#: nonprofit-board-management.php:459
-#: nonprofit-board-management.php:468
+#: nonprofit-board-management.php:454
+#: nonprofit-board-management.php:463
 msgid "Committees"
 msgstr ""
 
-#: nonprofit-board-management.php:480
+#: nonprofit-board-management.php:475
 msgid ""
 "There aren't currently any members on your board (which could definitely limit its effectiveness).\n"
 "                  Why don't you <a href=\"user-new.php\">add one now</a>? <br />Oh, and make sure to set the new user's role to \"Board Member\"."
 msgstr ""
 
-#: nonprofit-board-management.php:492
+#: nonprofit-board-management.php:487
 msgid " at "
 msgstr ""
 
-#: nonprofit-board-management.php:502
+#: nonprofit-board-management.php:497
 msgid "Edit"
 msgstr ""
 
-#: nonprofit-board-management.php:523
+#: nonprofit-board-management.php:518
 msgid ""
 "<strong>Your Photo:</strong> You can set your photo by creating a <a href=\"https://en.gravatar.com/\" target=\"_blank\">Gravatar account</a>\n"
 "            using the same email address you used here.<br />"
 msgstr ""
 
-#: nonprofit-board-management.php:525
+#: nonprofit-board-management.php:520
 msgid "<strong>Your Name:</strong> You can adjust your name by changing the \"Display name publicly as\" dropdown in <a href=\"profile.php\">your profile</a>."
 msgstr ""
 
-#: nonprofit-board-management.php:541
+#: nonprofit-board-management.php:536
 #, php-format
 msgid "%s Board Member"
 msgid_plural "%s Board Members"
 msgstr[0] ""
 msgstr[1] ""
 
-#: nonprofit-board-management.php:574
+#: nonprofit-board-management.php:569
 msgid ""
 "We've provided two resource sections.\n"
 "            One for you to include your own resources and one for some resources we think are helpful."
 msgstr ""
 
-#: nonprofit-board-management.php:577
+#: nonprofit-board-management.php:572
 msgid "Your Board Resources"
 msgstr ""
 
-#: nonprofit-board-management.php:579
+#: nonprofit-board-management.php:574
 msgid "Edit your board resources"
 msgstr ""
 
-#: nonprofit-board-management.php:586
+#: nonprofit-board-management.php:581
 msgid "Some Other Helpful Resources"
 msgstr ""
 
-#: nonprofit-board-management.php:588
+#: nonprofit-board-management.php:583
 msgid "A shared task list for your board."
 msgstr ""
 
-#: nonprofit-board-management.php:589
+#: nonprofit-board-management.php:584
 msgid "A collection of articles and tools on running a board."
 msgstr ""
 
-#: nonprofit-board-management.php:590
+#: nonprofit-board-management.php:585
 msgid "Featured content dedicated to nonprofit boards."
 msgstr ""
 
-#: nonprofit-board-management.php:591
+#: nonprofit-board-management.php:586
 msgid "An easy way to find a good time to meet."
 msgstr ""
 
-#: nonprofit-board-management.php:592
+#: nonprofit-board-management.php:587
 msgid "A good way to share files and collaborate on documents."
 msgstr ""
 
-#: nonprofit-board-management.php:593
+#: nonprofit-board-management.php:588
 msgid "Resources and blog posts on how nonprofits can use the web to do more good."
 msgstr ""
 
-#: nonprofit-board-management.php:616
+#: nonprofit-board-management.php:611
 msgid "Your board resources have been updated."
 msgstr ""
 
-#: nonprofit-board-management.php:618
+#: nonprofit-board-management.php:613
 msgid "View your board resources."
 msgstr ""
 
-#: nonprofit-board-management.php:628
+#: nonprofit-board-management.php:623
 msgid "Edit the content in your board resources section."
 msgstr ""
 
-#: nonprofit-board-management.php:636
+#: nonprofit-board-management.php:631
 msgid "Save Your Resources"
 msgstr ""
 
-#: nonprofit-board-management.php:641
+#: nonprofit-board-management.php:636
 msgid "Back to Resources"
 msgstr ""
 
-#: nonprofit-board-management.php:700
+#: nonprofit-board-management.php:695
 msgid "In case you need help here are some videos to help you navigate the board management plugin."
 msgstr ""
 
-#: nonprofit-board-management.php:704
+#: nonprofit-board-management.php:699
 msgid "How to Add a Board Member"
 msgstr ""
 
-#: nonprofit-board-management.php:709
+#: nonprofit-board-management.php:704
 msgid "How to Change Your Personal Information"
 msgstr ""
 
-#: nonprofit-board-management.php:714
+#: nonprofit-board-management.php:709
 msgid "How to Serve on the Board as a WordPress Admin"
 msgstr ""
 
-#: nonprofit-board-management.php:719
+#: nonprofit-board-management.php:714
 msgid "How to Add a Board Event"
 msgstr ""
 
-#: nonprofit-board-management.php:724
+#: nonprofit-board-management.php:719
 msgid "How to RSVP to an Upcoming Event"
 msgstr ""
 
-#: nonprofit-board-management.php:731
+#: nonprofit-board-management.php:726
 msgid "How to Create a Committee and Add Committee Members"
 msgstr ""
 
-#: nonprofit-board-management.php:736
+#: nonprofit-board-management.php:731
 msgid "How to Edit Your Board Resources"
 msgstr ""
 
-#: nonprofit-board-management.php:741
+#: nonprofit-board-management.php:736
 msgid "How to List Your Board Members on Your Public Website"
 msgstr ""
 
-#: nonprofit-board-management.php:746
+#: nonprofit-board-management.php:741
 msgid "Note: With the new WordPress editor you can use the Shortcode block and paste the shortcode \"[list_board_members]\" into the block to display your board members."
 msgstr ""
 
-#: nonprofit-board-management.php:778
+#: nonprofit-board-management.php:773
 msgid "You don't have any board members.  You should create some users and set their role to \"Board Member\"."
 msgstr ""
 
-#: nonprofit-board-management.php:808
+#: nonprofit-board-management.php:803
 msgid "View more board member details"
 msgstr ""
 
-#: nonprofit-board-management.php:889
+#: nonprofit-board-management.php:884
 msgid ""
 "You don't currently have the board member role, so you can't RSVP to board events,\n"
 "         join committees, or show up in the board member list."
