@@ -4,7 +4,7 @@ Plugin Name: Nonprofit Board Management
 Text Domain: nonprofit-board-management
 Domain Path: /languages
 Description: A simple, free way to manage your nonprofit’s board.
-Version: 1.3.3
+Version: 1.3.4
 Author: Wired Impact
 Author URI: https://wiredimpact.com/?utm_source=wordpress_admin&utm_medium=plugins_page&utm_campaign=nonprofit_board_management
 License: GPLv3
@@ -330,7 +330,8 @@ class WI_Board_Management {
      * Enqueue the necessary CSS.
      */
     public function insert_css(){
-      wp_enqueue_style( 'board-mgmt', BOARD_MANAGEMENT_PLUGINFULLURL . 'css/custom.css' );
+      //Version the stylesheet by when it last changed so browsers load the new styles after an update.
+      wp_enqueue_style( 'board-mgmt', BOARD_MANAGEMENT_PLUGINFULLURL . 'css/custom.css', array(), filemtime( BOARD_MANAGEMENT_PLUGINFULLPATH . 'css/custom.css' ) );
     }
 
 
@@ -384,7 +385,11 @@ class WI_Board_Management {
       //Create top level menu item
       global $wp_version;
       if( version_compare( $wp_version, '3.8RC2' ) >= 0 ){
-        $plugin_image = ''; //Use a CSS-based SVG if we're using MP6 with 3.8 or higher
+        //Draw the gavel with CSS in css/custom.css, the way Dashicons are drawn, so it
+        //shows in the admin color scheme's colors as soon as the page loads.  Passing
+        //'none' keeps WordPress from adding its default gear icon, which shows behind
+        //the gavel starting in WordPress 7.2 if no icon is given.
+        $plugin_image = 'none';
       }
       else {
         $plugin_image = BOARD_MANAGEMENT_PLUGINFULLURL . 'css/images/nonprofit-board-gavel-menu.png'; //Load image for older WordPress versions
