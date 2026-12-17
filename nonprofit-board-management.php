@@ -4,7 +4,7 @@ Plugin Name: Nonprofit Board Management
 Text Domain: nonprofit-board-management
 Domain Path: /languages
 Description: A simple, free way to manage your nonprofit’s board.
-Version: 1.3.3
+Version: 1.3.4
 Author: Wired Impact
 Author URI: https://wiredimpact.com/?utm_source=wordpress_admin&utm_medium=plugins_page&utm_campaign=nonprofit_board_management
 License: GPLv3
@@ -384,7 +384,17 @@ class WI_Board_Management {
       //Create top level menu item
       global $wp_version;
       if( version_compare( $wp_version, '3.8RC2' ) >= 0 ){
-        $plugin_image = ''; //Use a CSS-based SVG if we're using MP6 with 3.8 or higher
+        //Pass the gavel to WordPress as a base64-encoded SVG so WordPress shows only
+        //the gavel and colors it to match the admin menu.  Leaving the icon empty
+        //makes WordPress add its default gear icon, which shows behind the gavel
+        //starting in WordPress 7.2.
+        $gavel_svg = '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="18.4" viewBox="0 0 20 18.4">'
+          . '<path fill="black" d="M17.9,17.9c-1,0.6-1.1-0.6-1.1-0.6s-5-3.8-5.4-4.1c-1.3,0.4-1.1-0.9-1.1-0.9S10.2,12.2,10,12 c0,0-1.2,0.6-1.2-0.7l2.6-2.8l0.4,0c0.9,0.2,0.4,1.3,0.4,1.3s0.2,0.2,0.3,0.3c1.3-0.2,1.1,1,1.1,1s5.3,4,5.4,4.1 c1.1-0.3,1,0.6,0.9,0.9L17.9,17.9z"/>'
+          . '<path fill="black" d="M11.3,6.4c0,0-0.6,1.6-1.7,3c-0.8,1.1-2.8,2.5-2.8,2.5L2.1,8.1c0,0,0.6-1.8,1.8-3.3C5.6,3,6.6,2.6,6.6,2.6 L11.3,6.4z"/>'
+          . '<path fill="black" d="M6.3,13.8c-0.2,0.3-0.6,0.4-0.8,0.2L0.3,9.7C0.1,9.5,0.1,9.2,0.4,8.9l0.2-0.2c0.2-0.3,0.6-0.4,0.8-0.2l5.2,4.3 c0.2,0.2,0.2,0.5-0.1,0.8L6.3,13.8z"/>'
+          . '<path fill="black" d="M13.1,5.8c-0.2,0.3-0.6,0.4-0.8,0.2L7.1,1.8C6.9,1.6,6.9,1.3,7.1,1l0.2-0.2c0.2-0.3,0.6-0.4,0.8-0.2l5.3,4.3 c0.2,0.2,0.2,0.5-0.1,0.8L13.1,5.8z"/>'
+          . '</svg>';
+        $plugin_image = 'data:image/svg+xml;base64,' . base64_encode( $gavel_svg );
       }
       else {
         $plugin_image = BOARD_MANAGEMENT_PLUGINFULLURL . 'css/images/nonprofit-board-gavel-menu.png'; //Load image for older WordPress versions
